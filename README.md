@@ -1,9 +1,15 @@
+# SkyGeni – Sales Intelligence Challenge
+
+## Approach
+The project focuses on diagnosing the decline in win rates by analyzing pipeline quality rather than just pipeline volume. Exploratory analysis is used to identify segment-level patterns, followed by simple and interpretable metrics and models to understand key drivers of deal outcomes. The emphasis is on business reasoning and decision support for sales leadership.
+
+## How to Run the Project
+1. Clone the repository  
+2. Install required dependencies:
+   ```bash
+   pip install pandas numpy matplotlib seaborn scikit-learn
 
 
 
-The analysis focuses on understanding the decline in win rates despite a healthy pipeline by examining pipeline quality, deal efficiency, and key drivers of deal outcomes.
 
-- Exploratory data analysis and custom business metrics are implemented in the notebook.
-- A simple, interpretable decision engine is used to identify win-rate drivers.
-- Detailed business insights, system design, and reflections are provided in the attached DOCX document.
 
